@@ -37,8 +37,8 @@ const Hero = () => {
       />
       <div className={styles.container}>
         <div className={styles.textContainer}>
-          <h1 className={styles.nome}>Rode Ziembick</h1>
-          <h2 className={styles.titulo}>Psicanalista</h2>
+          <h1 className={styles.nome}>Rode Ziembick - Psicanalista</h1>
+          {/* <h2 className={styles.titulo}>Psicanalista</h2> */}
           <h3 className={`${styles.comentario}`}>
             Psicanálise de orientação lacaniana e freudiana. Mais de 10 anos
             de clínica em São Paulo
